@@ -1,0 +1,242 @@
+{
+  "questions": [
+    {
+      "id": "P5-Q1",
+      "question": "Tell me about a time when you were trying to understand a complex problem on your team and you had to dig into the details to figure it out. Who did you talk with or where did you have to look to find the most valuable information? How did you use that information to help solve the problem?",
+      "principle": "Dive Deep",
+      "difficulty": "medium",
+      "story_id": "story3"
+    },
+    {
+      "id": "P5-Q2",
+      "question": "Tell me about a situation that required you to dig deep to get to the root cause. How did you know you were focusing on the right things? What was the outcome? Would you have done anything differently?",
+      "principle": "Dive Deep",
+      "difficulty": "medium",
+      "story_id": "story3"
+    },
+    {
+      "id": "P5-Q3",
+      "question": "Tell me about a problem you had to solve that required in-depth thought and analysis. How did you know you were focusing on the right things? What was the outcome? Would you have done anything differently?",
+      "principle": "Dive Deep",
+      "difficulty": "medium",
+      "story_id": "story3"
+    },
+    {
+      "id": "P5-Q4",
+      "question": "Walk me through a big problem or issue in your organization that you helped to solve. How did you become aware of it? What information did you gather? What information was missing and how did you fill the gaps? Did you do a reflection at the conclusion of the project? If so, what did you learn?",
+      "principle": "Dive Deep",
+      "difficulty": "medium",
+      "story_id": "story3"
+    },
+    {
+      "id": "P5-Q5",
+      "question": "Tell me about a specific metric you have used to identify a need for a change in your department. Did you create the metric or was it already available? How did this and other information influence the change? What was the outcome of this change?",
+      "principle": "Dive Deep",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P5-Q6",
+      "question": "Have you ever created a metric that helped identify a need for a change in your department? What was the metric? Why did you create it? How did this and other information influence change? What was the outcome of the change?",
+      "principle": "Dive Deep",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P5-Q7",
+      "question": "Tell me about a time when you had to validate the assumptions underlying a direct report's project. How did you decide follow up was necessary? What steps, if any, did you take to validate the assumptions? What was the result? (Manager)",
+      "principle": "Dive Deep",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P5-Q8",
+      "question": "Tell me about a time when you sought diverse perspectives to evaluate the assumptions underlying a direct report's project. How did you ensure that you were being inclusive in your review? (Manager) (DEI)",
+      "principle": "Dive Deep",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P6-Q1",
+      "question": "Tell me about a time when you had to communicate a change in direction that you anticipated people would have concerns with. What did you do to understand the concerns and mitigate them? Were there any changes you made along the way after hearing these concerns? How did you handle questions and/or resistance? Were you able to get people comfortable with the change?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P6-Q2",
+      "question": "Give me an example of a tough or critical piece of feedback you received. What was it and what did you do about it?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P6-Q3",
+      "question": "Describe a time when you needed to influence a peer who had a differing opinion about a shared goal. What did you do? What was the outcome?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P6-Q4",
+      "question": "Give me an example of a time when you were not able to meet a commitment. What was the commitment and what were the obstacles that prevented success? What was the impact to your customers/peers and what did you learn from it?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P6-Q5",
+      "question": "Tell me about a time when your team's goals were out of alignment with another team you relied on in order to meet your goal. How did you work with the other team? Were you able to achieve your goals?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P6-Q6",
+      "question": "Tell me about a time when you uncovered a significant problem in your team. What was it and how did you communicate it to your manager and other stakeholders? What did you do to address the problem? How did you manage the impact of this problem for the rest of your team?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P6-Q7",
+      "question": "Describe a time when you improved morale and productivity on your team. What were the underlying problems and their causes? How did you prevent them from negatively impacting the team in the future?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P6-Q8",
+      "question": "Tell me about a time when a team member was struggling at work and you stepped in to help out. Why did you think they were struggling? Why did you decided to step in and support? What did you do to help out? How did it impact your work? What was the outcome? What did you learn from that situation?",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P6-Q9",
+      "question": "Tell me about a time when you experienced someone being treated unfairly. How did you respond? Would you have done anything differently? (DEI)",
+      "principle": "Earn Trust",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P7-Q1",
+      "question": "Give me an example of how you have helped save costs or eliminate waste within your role or organization. What was the situation? What was the impact?",
+      "principle": "Frugality",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P7-Q2",
+      "question": "Describe a time when you had to get a project or initiative completed with limited resources. How did you approach the situation? What was the impact? Knowing what you know now, would you have done anything differently?",
+      "principle": "Frugality",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P7-Q3",
+      "question": "Tell me about a time when you didn't have enough resources to do something you felt was important but found a creative way to get it done anyway. What was the situation? What other options did you consider? How did you decide on a path forward? What was the outcome?",
+      "principle": "Frugality",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P7-Q4",
+      "question": "Tell me about a time when you had to make tradeoffs between quality and cost. How did you weigh the options? What was the result? Would you have done anything differently?",
+      "principle": "Frugality",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P7-Q5",
+      "question": "Tell me about a time when you generated a creative solution to a problem or project without requiring additional resources. What was the problem? What was the solution and how did you come up with it? What was the outcome?",
+      "principle": "Frugality",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P7-Q6",
+      "question": "Give an example of a time you requested additional funding/budget to complete a project. Why was it needed? Did you try to figure out another approach? Did you get the additional resources? Why or why not?",
+      "principle": "Frugality",
+      "difficulty": "medium",
+      "story_id": "NO_STORY_FOR_THIS_QUESTION"
+    },
+    {
+      "id": "P7-Q7",
+      "question": "Describe a time when you had to decide whether or not to award or ask for additional resources. What criteria do you use for making the call? What was the outcome? Knowing what you know now, would you have done anything differently? (Manager)",
+      "principle": "Frugality",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P7-Q8",
+      "question": "Give an example of a time when you challenged your team to come up with a more efficient solution or process. What drove the request? How did you help? What were some of your biggest challenges? What were the end results? (Manager)",
+      "principle": "Frugality",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P8-Q1",
+      "question": "Tell me about a time when you strongly disagreed with your manager or peer on something you considered very important to the business. What was it and how did you handle it? Knowing what you know now, would you do anything differently?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q2",
+      "question": "Describe a time when you took an unpopular stance in a meeting with peers and your leader. What was it? Why did you feel strongly about it? What did you do? What was the outcome?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q3",
+      "question": "Often, we must make decisions as a group. Give me an example of a time you committed to a group decision even though you disagreed. What factors led you to commit to the decision? Would you make the same decision now?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q4",
+      "question": "Describe a time when you felt really strongly about something on a project but the team decided to go in a different direction. How hard did you press the issue? How did you approach that project afterward?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q5",
+      "question": "Tell me about a time when you pushed back against a decision that negatively impacted your team. What was the issue? How did it turn out? Would you have done anything differently?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q6",
+      "question": "Give me an example of when you submitted a great idea to your manager and they did not support it. What was the idea? How did you handle the lack of support?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q7",
+      "question": "Describe a time when you had to support a business initiative that you didn't agree with. How did you handle it? How did you deliver the message to your team?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q8",
+      "question": "Tell me about a time when the business gained something because you persisted for a length of time. Why were you so determined? How did it turn out?",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story5"
+    },
+    {
+      "id": "P8-Q9",
+      "question": "Give me an example of a time when you were inclusive and respectful of the perspectives of others although they had an opinion which was different than yours. How did you support your position? (DEI)",
+      "principle": "Have Backbone; Disagree and Commit",
+      "difficulty": "hard",
+      "story_id": "story6"
+    }
+  ]
+}

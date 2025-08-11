@@ -1,0 +1,249 @@
+{
+  "questions": [
+    {
+      "id": "P9-Q1",
+      "question": "Tell me about a time when you helped one of your team members develop their career. How did you help that team member? What was the result?",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P9-Q2",
+      "question": "Tell me about a time when you invested in an employee's development. What did you invest in and why? What was the outcome? Can you share an example where investing in an employee's development didn't work out?",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P9-Q3",
+      "question": "Give me an example of a time you provided feedback to develop the strengths of someone on your team. Were you able to positively impact their performance?",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P9-Q4",
+      "question": "Tell me about a time when you provided coaching for a team member. What started the coaching? What was the outcome?",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P9-Q5",
+      "question": "Tell me about someone you hired that you thought complemented your skills. How did you coach an individual in areas where you have a weakness? (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P9-Q6",
+      "question": "Tell me about a time when you helped a remote team member develop their career. Can you give me an example of a specific team member and how you helped them develop across the geographic distance? (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P9-Q7",
+      "question": "Describe a person who struggled to get promoted under your leadership and how you helped facilitate their success. (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P9-Q8",
+      "question": "Tell me about your most challenging talent review and promotion process that you conducted for your team. What made it challenging? What factors did you consider in your talent review? What factors did you consider in the promotion process? Did you incorporate a tool to counter unconscious bias? If yes, how? How do you manage perceptions of unfair treatment? What did you learn from this process? Knowing what you know now, would you have done anything different? (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P9-Q9",
+      "question": "Describe a time when you constructed a team to accomplish a goal. What factors did you consider in constructing the team? Did you factor diversity into your team construction? How did you balance work requirements, team skill composition, and team stretch opportunities? What do you consider when you allocate work? How did you ensure team members were able to work effectively together? Would you have done anything differently? (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P9-Q10",
+      "question": "Tell me about a time when you had a low performing individual on your team. How did you deliver feedback? Did their performance improve? (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P9-Q11",
+      "question": "How have you considered diversity, equity and inclusion as you are building and growing teams? Who did you seek input from and why? (DEI) (Manager)",
+      "principle": "Hire and Develop the Best",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P10-Q1",
+      "question": "Describe a time when you refused to compromise your standards around quality/customer service, and so on. Who was your customer? What was the result?",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P10-Q2",
+      "question": "Tell me about a time when you were unsatisfied with the way things were in your team or organization. What did you do to change it, if anything? What was the impact? Would you do anything differently in the future?",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P10-Q3",
+      "question": "Tell me about a time when you worked to improve the quality of a product/service/solution that was already getting good customer feedback. Why did you think it needed improvement? How did customers react?",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P10-Q4",
+      "question": "Tell me about a time when you had to make a decision between standards and delivery. What tradeoffs did you make? What was the outcome? Knowing what you know now, would you have done anything differently?",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P10-Q5",
+      "question": "Give me an example of a goal you've had where you wish you had done better. What was the goal? How could you have improved on it?",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P10-Q6",
+      "question": "Describe the most significant continuous improvement project that you led. What was the catalyst to this change and how did you go about it? What was the outcome?",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P10-Q7",
+      "question": "Give me an example of a time when you saw an accessibility issue for a product or service that wouldn't meet the needs of all customers. (DEI)",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P10-Q8",
+      "question": "Tell me about a time when you used feedback about your team to drive a change. How did you gather or receive feedback on your team's performance? What was the outcome? (Manager)",
+      "principle": "Insist on the Highest Standards",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P11-Q1",
+      "question": "Give me an example of a complex problem you solved with a simple solution. What made the problem complex? How do you know your solution addressed the problem?",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P11-Q2",
+      "question": "Describe the most innovative thing you've done and why you thought it was innovative. Ask for one or two more examples to see if it's a pattern of innovative thinking. What was the problem it was solving? What was innovative about it?",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P11-Q3",
+      "question": "Tell me about a time when you were able to make something simpler for customers. What drove you to implement this change? What was the impact?",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P11-Q4",
+      "question": "Describe a time when you influenced and drove new thinking and innovation out of your team. Give an example of how your approach led to a specific innovation.",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P11-Q5",
+      "question": "Tell me about a time when you had a challenging problem or situation that the usual approach wouldn't address. How did you select an alternative approach? What alternative approach(es) did you consider? What was the end result? What was the impact?",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P11-Q6",
+      "question": "Tell me about a novel idea you had or decision you made that had a big impact on your business. What was novel about it?",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story1"
+    },
+    {
+      "id": "P11-Q7",
+      "question": "Tell me about a time when you identified a simple change on your team to make the culture more inclusive. What problem were you trying to solve, what was the outcome? (DEI)",
+      "principle": "Invent and Simplify",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P11-Q8",
+      "question": "Tell me about a time when you enabled your team/a team member to implement a significant change or improvement. What problem were you trying to solve? How did you measure success? What was the end result/impact? (Manager)",
+      "principle": "Invent and Simplify",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P12-Q1",
+      "question": "Tell me about a time when you realized you needed a deeper level of subject matter expertise to do your job well. What did you do about it? What was the outcome? Is there anything you would have done differently?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q2",
+      "question": "Describe a time when you took on work outside of your comfort area. How did you identify what you needed to learn to be successful? How did you go about building expertise to meet your goal? Did you meet your goal?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q3",
+      "question": "Tell me about a time when you didn't know what to do next or how to solve a challenging problem. How do you learn what you don't know? What were the options you considered? How did you decide the best path forward? What was the outcome?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q4",
+      "question": "We all have things about ourselves we'd like to improve on at work. Give me an example of something that you've worked on to improve your overall work effectiveness. What resources did you identify to help you develop? What was the impact?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q5",
+      "question": "Give me an example of a time when you explored a new or unexpected area of an existing space. Why hadn't this been explored already? Why did you move forward? What were the results or what was the impact?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q6",
+      "question": "Describe a time when someone on your team challenged you to think differently about a problem. What was the situation? How did you respond? What was the outcome?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q7",
+      "question": "Tell me about a time when you used external trends to improve your own company's products or services. How did you keep up to date with external trends? How did you decide to apply them to your own company? What was the result?",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "story2"
+    },
+    {
+      "id": "P12-Q8",
+      "question": "Give me an example of a time when you were intentional about learning different cultures or identities. How has this led to a better customer or workplace experience? (DEI)",
+      "principle": "Learn and Be Curious",
+      "difficulty": "medium",
+      "story_id": "NO_STORY_FOR_THIS_QUESTION"
+    }
+  ]
+}

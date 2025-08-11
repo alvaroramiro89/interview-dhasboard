@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interview Dashboard - Alvaro De la Iglesia</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --amazon-orange: #ff9900;
+        --amazon-dark-orange: #e47911;
+        --amazon-blue: #232f3e;
+        --amazon-light-blue: #37475a;
+        --amazon-white: #ffffff;
+        --amazon-light-gray: #f8f9fa;
+        --amazon-gray: #6c757d;
+        --amazon-dark-gray: #495057;
+        --amazon-success: #28a745;
+        --amazon-warning: #ffc107;
+        --amazon-danger: #dc3545;
+        --amazon-info: #17a2b8;
+      }
+
+      body {
+        font-family: "Amazon Ember", "Segoe UI", Tahoma, Geneva, Verdana,
+          sans-serif;
+        background: linear-gradient(
+          135deg,
+          var(--amazon-blue) 0%,
+          var(--amazon-light-blue) 100%
+        );
+        min-height: 100vh;
+        color: var(--amazon-dark-gray);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 40px;
+        color: var(--amazon-white);
+        background: linear-gradient(
+          135deg,
+          var(--amazon-blue) 0%,
+          var(--amazon-light-blue) 100%
+        );
+        padding: 40px 20px;
+        border-radius: 15px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="50" cy="10" r="0.5" fill="rgba(255,255,255,0.1)"/><circle cx="10" cy="60" r="0.5" fill="rgba(255,255,255,0.1)"/><circle cx="90" cy="40" r="0.5" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        opacity: 0.3;
+      }
+
+      .header h1 {
+        font-size: 3rem;
+        margin-bottom: 15px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        font-weight: 700;
+        position: relative;
+        z-index: 1;
+      }
+
+      .header p {
+        font-size: 1.3rem;
+        opacity: 0.95;
+        font-weight: 300;
+        position: relative;
+        z-index: 1;
+      }
+
+      .amazon-logo {
+        color: var(--amazon-orange);
+        font-weight: 900;
+      }
+
+      .navigation {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .nav-btn {
+        background: var(--amazon-white);
+        border: 2px solid transparent;
+        padding: 15px 30px;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        color: var(--amazon-dark-gray);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .nav-btn::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 153, 0, 0.2),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .nav-btn:hover::before {
+        left: 100%;
+      }
+
+      .nav-btn:hover {
+        background: var(--amazon-orange);
+        color: var(--amazon-white);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(255, 153, 0, 0.3);
+        border-color: var(--amazon-dark-orange);
+      }
+
+      .nav-btn.active {
+        background: var(--amazon-orange);
+        color: var(--amazon-white);
+        border-color: var(--amazon-dark-orange);
+        box-shadow: 0 6px 20px rgba(255, 153, 0, 0.4);
+      }
+
+      /* Filters Section */
+      .filters {
+        background: var(--amazon-white);
+        padding: 25px;
+        border-radius: 12px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        border: 1px solid #e1e8ed;
+      }
+
+      .filters h3 {
+        color: var(--amazon-blue);
+        margin-bottom: 20px;
+        font-size: 1.4rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .filters h3::before {
+        content: "🔍";
+        font-size: 1.2rem;
+      }
+
+      .filter-group {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 15px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      .filter-group label {
+        font-weight: 600;
+        color: var(--amazon-dark-gray);
+        min-width: 140px;
+        font-size: 0.95rem;
+      }
+
+      .filter-group select {
+        padding: 12px 16px;
+        border: 2px solid #e1e8ed;
+        border-radius: 8px;
+        background: var(--amazon-white);
+        font-size: 14px;
+        min-width: 220px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+      }
+
+      .filter-group select:focus {
+        outline: none;
+        border-color: var(--amazon-orange);
+        box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.1);
+      }
+
+      .filter-group select:hover {
+        border-color: var(--amazon-orange);
+      }
+
+      /* Stories Grid */
+      .stories-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+        gap: 25px;
+      }
+
+      .story-card {
+        background: var(--amazon-white);
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: 1px solid #e1e8ed;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .story-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(
+          90deg,
+          var(--amazon-orange),
+          var(--amazon-dark-orange)
+        );
+      }
+
+      .story-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        border-color: var(--amazon-orange);
+      }
+
+      .story-header {
+        margin-bottom: 25px;
+      }
+
+      .story-number {
+        background: linear-gradient(
+          135deg,
+          var(--amazon-orange),
+          var(--amazon-dark-orange)
+        );
+        color: var(--amazon-white);
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 0.9em;
+        font-weight: 700;
+        display: inline-block;
+        margin-bottom: 12px;
+        box-shadow: 0 2px 8px rgba(255, 153, 0, 0.3);
+      }
+
+      .story-title {
+        font-size: 1.4em;
+        font-weight: 700;
+        color: var(--amazon-blue);
+        margin-bottom: 10px;
+        line-height: 1.3;
+      }
+
+      .story-meta {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+
+      .company-badge {
+        background: #e3f2fd;
+        color: #1976d2;
+        padding: 6px 12px;
+        border-radius: 16px;
+        font-size: 0.8em;
+        font-weight: 600;
+        border: 1px solid #bbdefb;
+      }
+
+      .category-badge {
+        background: #f3e5f5;
+        color: #7b1fa2;
+        padding: 6px 12px;
+        border-radius: 16px;
+        font-size: 0.8em;
+        font-weight: 600;
+        border: 1px solid #e1bee7;
+      }
+
+      .opening {
+        background: var(--amazon-light-gray);
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 25px;
+        border-left: 4px solid var(--amazon-orange);
+        position: relative;
+      }
+
+      .opening::before {
+        content: '"';
+        position: absolute;
+        top: -5px;
+        left: 15px;
+        font-size: 2rem;
+        color: var(--amazon-orange);
+        font-weight: bold;
+      }
+
+      .opening p {
+        margin-bottom: 10px;
+        font-style: italic;
+        color: var(--amazon-dark-gray);
+        line-height: 1.6;
+      }
+
+      .opening p:last-child {
+        margin-bottom: 0;
+      }
+
+      .star-section {
+        margin-bottom: 25px;
+      }
+
+      .star-section h4 {
+        color: var(--amazon-blue);
+        font-size: 1.1em;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+      }
+
+      .star-section h4::before {
+        content: "";
+        width: 24px;
+        height: 24px;
+        background: linear-gradient(
+          135deg,
+          var(--amazon-orange),
+          var(--amazon-dark-orange)
+        );
+        border-radius: 50%;
+        display: inline-block;
+        box-shadow: 0 2px 8px rgba(255, 153, 0, 0.3);
+      }
+
+      .star-section ul {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .star-section li {
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f0f0;
+        font-size: 0.9em;
+        color: var(--amazon-dark-gray);
+        line-height: 1.5;
+      }
+
+      .star-section li:last-child {
+        border-bottom: none;
+      }
+
+      .leadership-principles {
+        margin-top: 25px;
+        padding-top: 20px;
+        border-top: 2px solid #f0f0f0;
+      }
+
+      .leadership-principles h4 {
+        color: var(--amazon-blue);
+        margin-bottom: 15px;
+        font-size: 1.1em;
+        font-weight: 600;
+      }
+
+      .principle-tag {
+        display: inline-block;
+        background: #e8f5e8;
+        color: var(--amazon-success);
+        padding: 6px 12px;
+        border-radius: 16px;
+        font-size: 0.75em;
+        margin: 3px;
+        font-weight: 600;
+        border: 1px solid #c8e6c9;
+        transition: all 0.3s ease;
+      }
+
+      .principle-tag:hover {
+        background: var(--amazon-success);
+        color: var(--amazon-white);
+        transform: scale(1.05);
+      }
+
+      /* About Me and Why Amazon Sections */
+      .content-section {
+        background: var(--amazon-white);
+        border-radius: 12px;
+        padding: 40px;
+        box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+        line-height: 1.8;
+        color: var(--amazon-dark-gray);
+        border: 1px solid #e1e8ed;
+      }
+
+      .content-section h2 {
+        color: var(--amazon-blue);
+        margin-bottom: 25px;
+        font-size: 2rem;
+        font-weight: 700;
+        border-bottom: 3px solid var(--amazon-orange);
+        padding-bottom: 10px;
+      }
+
+      .content-section h3 {
+        color: var(--amazon-orange);
+        margin: 25px 0 15px 0;
+        font-size: 1.3em;
+        font-weight: 600;
+      }
+
+      .content-section p {
+        margin-bottom: 18px;
+        line-height: 1.7;
+      }
+
+      .content-section ul {
+        margin: 20px 0;
+        padding-left: 25px;
+      }
+
+      .content-section li {
+        margin-bottom: 10px;
+        line-height: 1.6;
+      }
+
+      .motivations-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        margin-top: 25px;
+      }
+
+      .motivation-card {
+        background: var(--amazon-light-gray);
+        padding: 25px;
+        border-radius: 12px;
+        border-left: 5px solid var(--amazon-orange);
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .motivation-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        background: var(--amazon-white);
+      }
+
+      .motivation-card h4 {
+        color: var(--amazon-orange);
+        margin-bottom: 12px;
+        font-size: 1.1em;
+        font-weight: 600;
+      }
+
+      /* Leadership Principles Grid */
+      .principles-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+      }
+
+      .principle-button {
+        background: linear-gradient(
+          135deg,
+          var(--amazon-blue),
+          var(--amazon-light-blue)
+        );
+        color: var(--amazon-white);
+        padding: 20px 25px;
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 0.95em;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-align: center;
+        line-height: 1.4;
+        box-shadow: 0 6px 20px rgba(35, 47, 62, 0.2);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .principle-button::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .principle-button:hover::before {
+        left: 100%;
+      }
+
+      .principle-button:hover {
+        background: linear-gradient(
+          135deg,
+          var(--amazon-orange),
+          var(--amazon-dark-orange)
+        );
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(255, 153, 0, 0.3);
+      }
+
+      /* Modal Styles */
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(8px);
+      }
+
+      .modal-content {
+        background-color: var(--amazon-white);
+        margin: 2% auto;
+        padding: 35px;
+        border-radius: 15px;
+        width: 92%;
+        max-width: 1000px;
+        max-height: 90vh;
+        overflow-y: auto;
+        position: relative;
+        box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+        border: 1px solid #e1e8ed;
+      }
+
+      .close {
+        position: absolute;
+        right: 25px;
+        top: 25px;
+        font-size: 32px;
+        font-weight: bold;
+        cursor: pointer;
+        color: var(--amazon-gray);
+        transition: all 0.3s ease;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: var(--amazon-light-gray);
+      }
+
+      .close:hover {
+        color: var(--amazon-danger);
+        background: #ffebee;
+        transform: rotate(90deg);
+      }
+
+      .modal-header {
+        margin-bottom: 30px;
+        padding-right: 50px;
+        border-bottom: 2px solid var(--amazon-orange);
+        padding-bottom: 20px;
+      }
+
+      .modal-header h2 {
+        color: var(--amazon-blue);
+        font-size: 2rem;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+
+      .modal-header p {
+        color: var(--amazon-gray);
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+
+      .questions-list {
+        display: grid;
+        gap: 20px;
+      }
+
+      .question-item {
+        background: var(--amazon-light-gray);
+        border-left: 5px solid var(--amazon-orange);
+        padding: 25px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .question-item:hover {
+        background: var(--amazon-white);
+        transform: translateX(8px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        border-left-color: var(--amazon-dark-orange);
+      }
+
+      .question-text {
+        font-weight: 600;
+        margin-bottom: 15px;
+        line-height: 1.6;
+        color: var(--amazon-blue);
+        font-size: 1.05rem;
+      }
+
+      .question-meta {
+        display: flex;
+        gap: 20px;
+        font-size: 0.9rem;
+        color: var(--amazon-gray);
+        flex-wrap: wrap;
+      }
+
+      .difficulty-badge {
+        padding: 6px 12px;
+        border-radius: 16px;
+        font-weight: 600;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .difficulty-easy {
+        background: #e8f5e8;
+        color: var(--amazon-success);
+        border: 1px solid #c8e6c9;
+      }
+
+      .difficulty-medium {
+        background: #fff3e0;
+        color: var(--amazon-warning);
+        border: 1px solid #ffe0b2;
+      }
+
+      .difficulty-hard {
+        background: #ffebee;
+        color: var(--amazon-danger);
+        border: 1px solid #ffcdd2;
+      }
+
+      .no-stories {
+        text-align: center;
+        padding: 60px;
+        color: var(--amazon-gray);
+        font-size: 1.2em;
+        background: var(--amazon-white);
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .no-stories::before {
+        content: "📭";
+        font-size: 3rem;
+        display: block;
+        margin-bottom: 20px;
+      }
+
+      /* Loading Animation */
+      .loading {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        border: 3px solid rgba(255, 153, 0, 0.3);
+        border-radius: 50%;
+        border-top-color: var(--amazon-orange);
+        animation: spin 1s ease-in-out infinite;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Scrollbar Styling */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: var(--amazon-light-gray);
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: var(--amazon-orange);
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--amazon-dark-orange);
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 15px;
+        }
+
+        .header {
+          padding: 30px 15px;
+          margin-bottom: 30px;
+        }
+
+        .header h1 {
+          font-size: 2.2rem;
+        }
+
+        .header p {
+          font-size: 1.1rem;
+        }
+
+        .navigation {
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+          margin-bottom: 30px;
+        }
+
+        .nav-btn {
+          width: 100%;
+          max-width: 320px;
+          padding: 18px 25px;
+        }
+
+        .filters {
+          padding: 20px;
+        }
+
+        .filter-group {
+          flex-direction: column;
+          gap: 10px;
+          align-items: stretch;
+        }
+
+        .filter-group label {
+          min-width: auto;
+          font-size: 0.9em;
+        }
+
+        .filter-group select {
+          min-width: 100%;
+          padding: 15px;
+        }
+
+        .stories-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        .story-card {
+          padding: 25px;
+        }
+
+        .story-title {
+          font-size: 1.2em;
+        }
+
+        .principles-grid {
+          grid-template-columns: 1fr;
+          gap: 15px;
+        }
+
+        .principle-button {
+          padding: 18px 20px;
+          font-size: 0.9em;
+        }
+
+        .content-section {
+          padding: 25px;
+        }
+
+        .content-section h2 {
+          font-size: 1.6rem;
+        }
+
+        .modal-content {
+          margin: 5% auto;
+          width: 95%;
+          padding: 25px;
+        }
+
+        .modal-header h2 {
+          font-size: 1.5rem;
+        }
+
+        .question-item {
+          padding: 20px;
+        }
+
+        .question-text {
+          font-size: 1rem;
+        }
+
+        .question-meta {
+          flex-direction: column;
+          gap: 8px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .container {
+          padding: 10px;
+        }
+
+        .header {
+          padding: 25px 15px;
+        }
+
+        .header h1 {
+          font-size: 1.8rem;
+        }
+
+        .header p {
+          font-size: 1rem;
+        }
+
+        .nav-btn {
+          padding: 15px 20px;
+          font-size: 0.9em;
+        }
+
+        .filters {
+          padding: 15px;
+        }
+
+        .story-card {
+          padding: 20px;
+        }
+
+        .story-title {
+          font-size: 1.1em;
+        }
+
+        .opening {
+          padding: 15px;
+        }
+
+        .opening p {
+          font-size: 0.9em;
+        }
+
+        .content-section {
+          padding: 20px;
+        }
+
+        .content-section h2 {
+          font-size: 1.4rem;
+        }
+
+        .modal-content {
+          margin: 2% auto;
+          width: 98%;
+          padding: 20px;
+        }
+
+        .modal-header h2 {
+          font-size: 1.3rem;
+        }
+
+        .question-item {
+          padding: 15px;
+        }
+
+        .question-text {
+          font-size: 0.95em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1><span class="amazon-logo">Amazon</span> Interview Dashboard</h1>
+        <p>Alvaro De la Iglesia - Program Manager / Product Owner</p>
+      </div>
+
+      <div class="navigation">
+        <button class="nav-btn active" onclick="showSection('stories')">
+          📚 Stories
+        </button>
+        <button class="nav-btn" onclick="showSection('about')">
+          👤 About Me
+        </button>
+        <button class="nav-btn" onclick="showSection('why-amazon')">
+          🏢 Why Amazon
+        </button>
+        <button class="nav-btn" onclick="showSection('principles')">
+          ⭐ Leadership Principles
+        </button>
+      </div>
+
+      <!-- Stories Section -->
+      <div id="stories-section" class="section">
+        <div class="filters">
+          <h3>Filter Stories</h3>
+          <div class="filter-group">
+            <label for="companyFilter">Company:</label>
+            <select id="companyFilter">
+              <option value="">All Companies</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="categoryFilter">Category:</label>
+            <select id="categoryFilter">
+              <option value="">All Categories</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="principleFilter">Leadership Principle:</label>
+            <select id="principleFilter">
+              <option value="">All Principles</option>
+            </select>
+          </div>
+        </div>
+        <div id="stories-grid" class="stories-grid">
+          <!-- Stories will be loaded here -->
+        </div>
+      </div>
+
+      <!-- About Me Section -->
+      <div id="about-section" class="section" style="display: none">
+        <div id="about-content" class="content-section">
+          <!-- About content will be loaded here -->
+        </div>
+      </div>
+
+      <!-- Why Amazon Section -->
+      <div id="why-amazon-section" class="section" style="display: none">
+        <div id="why-amazon-content" class="content-section">
+          <!-- Why Amazon content will be loaded here -->
+        </div>
+      </div>
+
+      <!-- Leadership Principles Section -->
+      <div id="principles-section" class="section" style="display: none">
+        <div id="principles-grid" class="principles-grid">
+          <!-- Principles will be loaded here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Questions Modal -->
+    <div id="questionModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div id="modal-content">
+          <!-- Modal content will be loaded here -->
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Global variables
+      let currentSection = "stories";
+      let allStories = [];
+      let filteredStories = [];
+      let allQuestions = [];
+
+      // Initialize the application
+      document.addEventListener("DOMContentLoaded", function () {
+        loadAllData();
+      });
+
+      // Load all JSON data
+      async function loadAllData() {
+        try {
+          // Show loading state
+          document.getElementById("stories-grid").innerHTML =
+            '<div class="no-stories"><div class="loading"></div> Loading stories...</div>';
+
+          // Load stories from STAR_Formats.json
+          const storiesResponse = await fetch("./STAR_Formats.json");
+          const storiesData = await storiesResponse.json();
+          allStories = storiesData.star_formats;
+          filteredStories = [...allStories];
+
+          // Load questions from all batches
+          const questionPromises = [
+            fetch("./questions/questions_batch_1.json"),
+            fetch("./questions/questions_batch_2.json"),
+            fetch("./questions/questions_batch_3.json"),
+            fetch("./questions/questions_batch_4.json"),
+          ];
+
+          const questionResponses = await Promise.all(questionPromises);
+          const questionData = await Promise.all(
+            questionResponses.map((r) => r.json())
+          );
+
+          allQuestions = questionData.reduce((acc, batch) => {
+            return acc.concat(batch.questions || []);
+          }, []);
+
+          // Load About Me and Why Amazon data
+          const [aboutResponse, whyAmazonResponse] = await Promise.all([
+            fetch("./About_Alvaro.json"),
+            fetch("./Why_Amazon.json"),
+          ]);
+
+          const aboutData = await aboutResponse.json();
+          const whyAmazonData = await whyAmazonResponse.json();
+
+          // Initialize all sections
+          initializeStoriesSection();
+          initializeAboutSection(aboutData);
+          initializeWhyAmazonSection(whyAmazonData);
+          initializePrinciplesSection();
+        } catch (error) {
+          console.error("Error loading data:", error);
+          document.body.innerHTML =
+            '<div style="text-align: center; padding: 50px; color: white; background: var(--amazon-danger); border-radius: 12px; margin: 20px;"><h2>❌ Error loading data</h2><p>Please check your JSON files and try again.</p></div>';
+        }
+      }
+
+      // Initialize Stories section
+      function initializeStoriesSection() {
+        populateFilters();
+        displayStories();
+      }
+
+      // Populate filters
+      function populateFilters() {
+        const companies = [
+          ...new Set(allStories.map((story) => story.company)),
+        ];
+        const categories = [
+          ...new Set(allStories.map((story) => story.category)),
+        ];
+        const principles = [
+          ...new Set(
+            allStories.flatMap((story) => story.leadership_principles)
+          ),
+        ];
+
+        const companyFilter = document.getElementById("companyFilter");
+        const categoryFilter = document.getElementById("categoryFilter");
+        const principleFilter = document.getElementById("principleFilter");
+
+        companies.forEach((company) => {
+          const option = document.createElement("option");
+          option.value = company;
+          option.textContent = company;
+          companyFilter.appendChild(option);
+        });
+
+        categories.forEach((category) => {
+          const option = document.createElement("option");
+          option.value = category;
+          option.textContent = category;
+          categoryFilter.appendChild(option);
+        });
+
+        principles.sort().forEach((principle) => {
+          const option = document.createElement("option");
+          option.value = principle;
+          option.textContent = principle;
+          principleFilter.appendChild(option);
+        });
+      }
+
+      // Filter stories
+      function filterStories() {
+        const companyFilter = document.getElementById("companyFilter").value;
+        const categoryFilter = document.getElementById("categoryFilter").value;
+        const principleFilter =
+          document.getElementById("principleFilter").value;
+
+        filteredStories = allStories.filter((story) => {
+          const companyMatch =
+            !companyFilter || story.company === companyFilter;
+          const categoryMatch =
+            !categoryFilter || story.category === categoryFilter;
+          const principleMatch =
+            !principleFilter ||
+            story.leadership_principles.includes(principleFilter);
+
+          return companyMatch && categoryMatch && principleMatch;
+        });
+
+        displayStories();
+      }
+
+      // Display stories
+      function displayStories() {
+        const container = document.getElementById("stories-grid");
+
+        if (filteredStories.length === 0) {
+          container.innerHTML =
+            '<div class="no-stories">No stories match the selected filters.</div>';
+          return;
+        }
+
+        container.innerHTML = filteredStories
+          .map(
+            (story) => `
+                        <div class="story-card" onclick="showStoryQuestions('${
+                          story.story_id
+                        }')">
+                            <div class="story-header">
+                                <div class="story-number">${
+                                  story.story_number
+                                }</div>
+                                <div class="story-title">${story.project}</div>
+                                <div class="story-meta">
+                                    <span class="company-badge">${
+                                      story.company
+                                    }</span>
+                                    <span class="category-badge">${
+                                      story.category
+                                    }</span>
+                                </div>
+                            </div>
+
+                            <div class="opening">
+                                ${story.opening
+                                  .map((line) => `<p>${line}</p>`)
+                                  .join("")}
+                            </div>
+
+                            <div class="star-section">
+                                <h4>Situation</h4>
+                                <ul>
+                                    ${story.situation
+                                      .map((item) => `<li>${item}</li>`)
+                                      .join("")}
+                                </ul>
+                            </div>
+
+                            <div class="star-section">
+                                <h4>Task</h4>
+                                <ul>
+                                    ${story.task
+                                      .map((item) => `<li>${item}</li>`)
+                                      .join("")}
+                                </ul>
+                            </div>
+
+                            <div class="star-section">
+                                <h4>Action</h4>
+                                <ul>
+                                    ${story.action
+                                      .map((item) => `<li>${item}</li>`)
+                                      .join("")}
+                                </ul>
+                            </div>
+
+                            <div class="star-section">
+                                <h4>Results</h4>
+                                <ul>
+                                    ${story.results
+                                      .map((item) => `<li>${item}</li>`)
+                                      .join("")}
+                                </ul>
+                            </div>
+
+                            <div class="leadership-principles">
+                                <h4>Leadership Principles:</h4>
+                                ${story.leadership_principles
+                                  .map(
+                                    (principle) =>
+                                      `<span class="principle-tag">${principle}</span>`
+                                  )
+                                  .join("")}
+                            </div>
+                        </div>
+                    `
+          )
+          .join("");
+      }
+
+      // Initialize About section
+      function initializeAboutSection(data) {
+        const aboutContent = document.getElementById("about-content");
+        const personal = data.personal_narrative;
+
+        aboutContent.innerHTML = `
+                <h2>${personal.name}</h2>
+                <h3>${personal.title}</h3>
+                <p><strong>Background:</strong> ${personal.background}</p>
+                
+                <h3>My Story</h3>
+                <p>${personal.story}</p>
+                
+                <h3>Career Transition</h3>
+                <p>${personal.transition}</p>
+                
+                <h3>Recent Experience</h3>
+                <p>${personal.recent_experience}</p>
+                
+                <h3>Key Achievements</h3>
+                <ul>
+                    ${personal.key_achievements
+                      .map((achievement) => `<li>${achievement}</li>`)
+                      .join("")}
+                </ul>
+            `;
+      }
+
+      // Initialize Why Amazon section
+      function initializeWhyAmazonSection(data) {
+        const whyAmazonContent = document.getElementById("why-amazon-content");
+        const whyAmazon = data.why_amazon;
+
+        whyAmazonContent.innerHTML = `
+                <h2>${whyAmazon.title}</h2>
+                <p>${whyAmazon.narrative}</p>
+                
+                <h3>Key Points</h3>
+                <ul>
+                    ${whyAmazon.key_points
+                      .map((point) => `<li>${point}</li>`)
+                      .join("")}
+                </ul>
+                
+                <h3>Motivations</h3>
+                <div class="motivations-grid">
+                    ${Object.entries(whyAmazon.motivations)
+                      .map(
+                        ([key, value]) => `
+                                <div class="motivation-card">
+                                    <h4>${key
+                                      .replace(/_/g, " ")
+                                      .replace(/\b\w/g, (l) =>
+                                        l.toUpperCase()
+                                      )}</h4>
+                                    <p>${value}</p>
+                                </div>
+                            `
+                      )
+                      .join("")}
+                </div>
+            `;
+      }
+
+      // Initialize Principles section
+      function initializePrinciplesSection() {
+        // Define the 16 Amazon Leadership Principles
+        const principles = [
+          "Customer Obsession",
+          "Ownership",
+          "Invent and Simplify",
+          "Are Right, A Lot",
+          "Learn and Be Curious",
+          "Hire and Develop the Best",
+          "Insist on the Highest Standards",
+          "Think Big",
+          "Bias for Action",
+          "Frugality",
+          "Earn Trust",
+          "Dive Deep",
+          "Have Backbone; Disagree and Commit",
+          "Deliver Results",
+          "Strive to be Earth's Best Employer",
+          "Success and Scale Bring Broad Responsibility",
+        ];
+
+        const principlesGrid = document.getElementById("principles-grid");
+
+        principlesGrid.innerHTML = principles
+          .map(
+            (principle) => `
+                        <button class="principle-button" onclick="showQuestionsForPrinciple('${principle}')">
+                            ${principle}
+                        </button>
+                    `
+          )
+          .join("");
+      }
+
+      // Show section
+      function showSection(section) {
+        // Hide all sections
+        document
+          .querySelectorAll(".section")
+          .forEach((s) => (s.style.display = "none"));
+
+        // Show selected section
+        document.getElementById(section + "-section").style.display = "block";
+
+        // Update navigation buttons
+        document.querySelectorAll(".nav-btn").forEach((btn) => {
+          btn.classList.remove("active");
+        });
+        event.target.classList.add("active");
+
+        currentSection = section;
+      }
+
+      // Show story questions
+      function showStoryQuestions(storyId) {
+        const storyQuestions = allQuestions.filter(
+          (q) => q.story_id === storyId
+        );
+        const story = allStories.find((s) => s.story_id === storyId);
+
+        if (storyQuestions.length === 0) {
+          alert("No questions available for this story yet.");
+          return;
+        }
+
+        const modalContent = document.getElementById("modal-content");
+        modalContent.innerHTML = `
+                <div class="modal-header">
+                    <h2>${story.project}</h2>
+                    <p>${story.opening.join(" ")}</p>
+                </div>
+                <div class="questions-list">
+                    ${storyQuestions
+                      .map(
+                        (q) => `
+                                <div class="question-item">
+                                    <div class="question-text">${q.question}</div>
+                                    <div class="question-meta">
+                                        <span class="difficulty-badge difficulty-${q.difficulty}">${q.difficulty}</span>
+                                        <span>${q.principle}</span>
+                                    </div>
+                                </div>
+                            `
+                      )
+                      .join("")}
+                </div>
+            `;
+
+        document.getElementById("questionModal").style.display = "block";
+      }
+
+      // Show questions for principle
+      function showQuestionsForPrinciple(principle) {
+        const principleQuestions = allQuestions.filter((q) =>
+          q.principle.toLowerCase().includes(principle.toLowerCase())
+        );
+
+        const modalContent = document.getElementById("modal-content");
+        modalContent.innerHTML = `
+                <div class="modal-header">
+                    <h2>${principle}</h2>
+                    <p>${principleQuestions.length} questions available</p>
+                </div>
+                <div class="questions-list">
+                    ${principleQuestions
+                      .map(
+                        (q) => `
+                                <div class="question-item">
+                                    <div class="question-text">${
+                                      q.question
+                                    }</div>
+                                    <div class="question-meta">
+                                        <span class="difficulty-badge difficulty-${
+                                          q.difficulty
+                                        }">${q.difficulty}</span>
+                                        <span>${q.principle}</span>
+                                        ${
+                                          q.story_id
+                                            ? `<span>Story: ${q.story_id}</span>`
+                                            : ""
+                                        }
+                                    </div>
+                                </div>
+                            `
+                      )
+                      .join("")}
+                </div>
+            `;
+
+        document.getElementById("questionModal").style.display = "block";
+      }
+
+      // Close modal
+      function closeModal() {
+        document.getElementById("questionModal").style.display = "none";
+      }
+
+      // Close modal when clicking outside
+      window.onclick = function (event) {
+        const modal = document.getElementById("questionModal");
+        if (event.target === modal) {
+          modal.style.display = "none";
+        }
+      };
+
+      // Event listeners for filters
+      document
+        .getElementById("companyFilter")
+        .addEventListener("change", filterStories);
+      document
+        .getElementById("categoryFilter")
+        .addEventListener("change", filterStories);
+      document
+        .getElementById("principleFilter")
+        .addEventListener("change", filterStories);
+    </script>
+  </body>
+</html>

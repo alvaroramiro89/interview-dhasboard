@@ -1,0 +1,249 @@
+{
+  "questions": [
+    {
+      "id": "P13-Q1",
+      "question": "Tell me about a time when you took on something significant outside your area of responsibility. Why was it important? What was the outcome?",
+      "principle": "Ownership",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P13-Q2",
+      "question": "Describe a time when you didn't think you were going to meet a commitment you promised. How did you identify the risk and communicate it to stakeholders? Is there anything you would do differently?",
+      "principle": "Ownership",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P13-Q3",
+      "question": "Give me an example of an initiative you undertook because you saw that it could benefit the whole company or your customers, but wasn't within any group's individual responsibility so nothing was being done.",
+      "principle": "Ownership",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P13-Q4",
+      "question": "Tell me about a time when you made a hard decision to sacrifice short term gain for something that would create long term value for the business. What was the outcome? Knowing what you know now, would you have done anything differently?",
+      "principle": "Ownership",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P13-Q5",
+      "question": "Describe a time when you had to transition a project you owned to a new owner. What steps did you take to make sure the transition went smoothly? Tell me about a time that you chose to get involved in a project that you had already transitioned to somebody else. What was the situation? Why was it important to get involved?",
+      "principle": "Ownership",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P13-Q6",
+      "question": "Tell me about a time when you saw a peer struggling and decided to step in and help. What was the situation? Why did you decide to step in? What actions did you take?",
+      "principle": "Ownership",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q1",
+      "question": "Tell me about time when you were working on an initiative or goal and saw an opportunity to do something much bigger or better than the initial focus. Did you take that opportunity? Why or why not? What was the outcome?",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q2",
+      "question": "Give me an example of how you have changed the direction or view of a specific function/department and helped them embrace a new way of thinking. Why was a change needed? What was the outcome?",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q3",
+      "question": "Give me an example of a time you proposed a novel approach to a problem. What was the problem and why did it require a novel approach? Was your approach successful?",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q4",
+      "question": "Tell me about a time when you drove adoption for your vision/ideas. How did you know your vision/idea was adopted by others? How did you drive adoption for your vision/ideas? How did you track adoption? Would you do anything differently?",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q5",
+      "question": "Give me an example of an idea or vision you had which was adopted by global stakeholders. How did you drive adoption for your vision/ideas? How did you track adoption? Would you do anything differently?",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q6",
+      "question": "Tell me about a time when you thought differently to improve a process that was working. What assumptions did you have to question? How did you evaluate if the change improved the process? Knowing what you know now, would you do anything differently?",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story4"
+    },
+    {
+      "id": "P14-Q7",
+      "question": "How have you communicated a vision to ensure that your product/service/process provided accessibility for all? Who did you seek input from and why? (DEI)",
+      "principle": "Think Big",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P14-Q8",
+      "question": "Tell me about a time when you encouraged a team member or organization to take a big risk. How did you balance the risk against existing business goals? What was the outcome? What did you learn from this situation? (Manager)",
+      "principle": "Think Big",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P14-Q9",
+      "question": "Tell me about a time when you established a vision for a (team, product, initiative) when there wasn't one. How did you gain buy-in and drive execution? What was the outcome? Would you have done anything differently? (Manager)",
+      "principle": "Think Big",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q1",
+      "question": "Tell me a time when you helped build a more inclusive working environment. What problems were you trying to address? What did you do? What were the employees' reactions? How did the changes help the employees?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q2",
+      "question": "Tell me about a time when you advocated for someone who had less influence or seniority than you. How or why did you advocated for them and what was the outcome?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q3",
+      "question": "Describe a time when you implemented a change at work aimed at improving the work experience of yourself or coworkers. What was the goal? Why did you feel this change was necessary? What was the outcome?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q4",
+      "question": "Describe a time when you promoted diversity, equity, or inclusion in the workplace. What forms of diversity did you consider (for example, gender, ethnicity, personal interests)? What approach did you use?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q5",
+      "question": "Tell me about a time when you showed compassion toward someone during a stressful or high-pressure situation. How did you recognize that it was important to demonstrate sensitivity? What did you do to demonstrate compassion? What were the outcomes for that person and the situation?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q6",
+      "question": "Tell me about a time when you supported or empowered someone else on your team to achieve a professional or personal goal. What was your role in the situation? How did it impact you?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q7",
+      "question": "Give me an example of a time when you organized or participated in an initiative to foster an enjoyable work environment. What was the activity or initiative? What did you do? How did other employees react?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q8",
+      "question": "Tell me about a time when you noticed someone was being excluded or treated unfairly. Were you able to do anything to help?",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "medium",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q9",
+      "question": "Tell me about a time you created an environment where your direct reports felt comfortable speaking up with questions, concerns, ideas, or mistakes. How did you do this and how do you know that it worked? (Manager)",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q10",
+      "question": "Give me an example of when you worked to improve your team's work environment? Why did you think the improvement was needed? How did you decide what steps to take? What impact did this improvement have on your team? (Manager)",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P15-Q11",
+      "question": "Tell me about a time you influenced a change that fostered diversity, equity, and inclusion on your team or in your org? What indicators did you use to identify the problem? What measures did you employ to course correct the issue? (Manager)",
+      "principle": "Strive to be Earth's Best Employer",
+      "difficulty": "hard",
+      "story_id": "story6"
+    },
+    {
+      "id": "P16-Q1",
+      "question": "Tell me about a time you worked on a project that had impact beyond your immediate client/customer/organization. How did you approach the potential downstream impact of this work? When in the course of the project did you start thinking about this impact, and what efforts did you make to manage this impact? What were the risks?",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q2",
+      "question": "Tell me about a time when you decided to change a decision because of unintended consequences for your customers. What was the impact to your customers? What tradeoffs did you have to make? How did your new solution better serve your customers?",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q3",
+      "question": "Tell me about a time when you changed course because of the negative impact you were going to cause to a third-party.",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q4",
+      "question": "Tell me a time when you thought carefully about social responsibility as a critical aspect of your decision making. Why was social responsibility important? How did it (i.e., considering social responsibility) have impact on the decision-making process?",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q5",
+      "question": "Tell me about a time when you considered everyone who was affected by your work, not just your direct customers or people within your organization.",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q6",
+      "question": "Describe a time when you had to balance growth or perceived progress with environmental or societal impacts. What were the environmental or societal impacts? What steps did you take to minimize any negative impacts?",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q7",
+      "question": "Tell me about a time where you realized a project you were working on would have unintended, and perhaps undesired, consequences in the future. Can you tell me about a time when you didn't realize the unintended consequences until the project was complete?",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q8",
+      "question": "Tell me about a time you left something better than how you found it. What was it and how did you change or impact it? How did your actions influence things for the better?",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "story2"
+    },
+    {
+      "id": "P16-Q9",
+      "question": "Tell me about a time you influenced an organizational change to bring new social awareness and responsibility among the teams. What activities or exercises did you employ to promote this awareness? What was the outcome from these efforts? (Manager)",
+      "principle": "Success and Scale Bring Broad Responsibility",
+      "difficulty": "hard",
+      "story_id": "NO_STORY_FOR_THIS_QUESTION"
+    }
+  ]
+}

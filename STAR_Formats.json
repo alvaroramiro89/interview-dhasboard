@@ -1,0 +1,730 @@
+{
+  "star_formats": [
+    {
+      "story_id": "construction_challao",
+      "story_number": "Story 1",
+      "project": "Challao Urban Recovery Project",
+      "company": "Construction",
+      "category": "Waterfall Projects",
+      "leadership_principles": [
+        "Customer Obsession",
+        "Deliver Results",
+        "Dive Deep",
+        "Think Big",
+        "Have Backbone; Disagree and Commit",
+        "Bias for Action",
+        "Are Right a Lot",
+        "Earn Trust",
+        "Ownership",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality"
+      ],
+      "opening": [
+        "I led a $90M urban recovery program in Challao.",
+        "A rigorous audit exposed inefficiencies; we redirected funds to water, sanitation, and lighting—improving life for 3,000+ families and setting a new standard for efficiency reviews."
+      ],
+      "situation": [
+        "2019 Program Manager of Public Works, responsible for 5 programs including $16M Challao urban recovery",
+        "3,000+ families in marginalized area with 85% infrastructure deficiencies, 90% sanitation issues",
+        "Managing 10+ engineers, 10+ contractors, 50+ community stakeholders across 18-month timeline",
+        "Project included paving, lighting, water, sewage, health center, public spaces, electrical infrastructure",
+        "Needed to transform neighborhood while ensuring maximum impact per peso invested"
+      ],
+      "task": [
+        "Transform 3,000+ family neighborhood with 85% infrastructure gaps into sustainable community",
+        "Manage $16M budget across 20+ stakeholders within 18-month timeline"
+      ],
+      "action": [
+        "Implemented GIS mapping to identify 450+ critical infrastructure points and prioritize interventions",
+        "Established weekly stakeholder meetings with 50+ participants and real-time progress dashboard",
+        "Conducted 30+ community workshops and negotiated with 15+ contractors simultaneously",
+        "Implemented daily quality control across 8 construction zones and 24/7 emergency response",
+        "Challenged initial scope, reallocated electrical resources to public spaces for higher impact"
+      ],
+      "results": [
+        "15-25% reduction in sanitation-related illnesses, 30% decrease in respiratory illnesses",
+        "35% increase in safety perception, 8-15% reduction in crime through improved lighting",
+        "450+ streetlights installed, 80-120 new businesses created, 12% employment increase",
+        "40-60% property value increase, 90% homes formalized",
+        "Project completed on time/budget, established new efficiency audit standard"
+      ]
+    },
+    {
+      "story_id": "construction_warehouse",
+      "story_number": "Story 2",
+      "project": "Warehouse Stock Visibility System",
+      "company": "Construction",
+      "category": "Waterfall Projects",
+      "leadership_principles": [
+        "Customer Obsession",
+        "Deliver Results",
+        "Dive Deep",
+        "Think Big",
+        "Have Backbone; Disagree and Commit",
+        "Bias for Action",
+        "Ownership",
+        "Earn Trust",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality",
+        "Are Right a Lot"
+      ],
+      "opening": [
+        "I built a warehouse inventory system from scratch using Google Sheets when the central office had zero visibility into $1M monthly inventory.",
+        "We cut reporting time by 90% and reduced urgent orders by 15%—turning a manual 6-hour weekly process into a 30-minute automated system."
+      ],
+      "situation": [
+        "2019 Civil Engineer and Project Manager managing on-site warehouse with 250+ material types and $1M+ monthly inventory value",
+        "Central office lacked real-time inventory visibility, causing weekly delays of 2-3 days and 20% excess orders",
+        "Team spending 6 hours weekly on manual inventory reporting, urgent orders increasing by 30% monthly",
+        "No budget or IT support available, needed to build solution while maintaining daily operations",
+        "Solution had to scale to other warehouses and integrate with existing procurement processes"
+      ],
+      "task": [
+        "Analyze current inventory processes and identify root causes of visibility issues",
+        "Design and implement automated tracking system using available tools without budget or IT support"
+      ],
+      "action": [
+        "Conducted comprehensive analysis of 6 inventory warehouses to identify patterns and bottlenecks",
+        "Mapped end-to-end inventory process from material receipt to consumption across 5 construction sites",
+        "Designed Google Forms/Sheets-based system with automated tracking and real-time dashboards",
+        "Analyzed 250+ material types to understand consumption patterns and reorder points",
+        "Created user-friendly interface that reduced training time from 2 weeks to 2 days"
+      ],
+      "results": [
+        "Cut reporting time by 90% (6h/week to 30m/week), saving 5.5 hours weekly per warehouse",
+        "Reduced urgent orders by 15% through better visibility and proactive reordering",
+        "Improved inventory accuracy by 95% through automated tracking and validation",
+        "Adopted by 3 other site teams as standard solution within 6 months",
+        "Saved $50K in software expenses by using existing Google Workspace licenses"
+      ]
+    },
+    {
+      "story_id": "construction_wine_pools",
+      "story_number": "Story 3",
+      "project": "Wine Pools Construction Project",
+      "company": "Construction",
+      "category": "Waterfall Projects",
+      "leadership_principles": [
+        "Have Backbone; Disagree and Commit",
+        "Deliver Results",
+        "Dive Deep",
+        "Are Right a Lot",
+        "Customer Obsession",
+        "Bias for Action",
+        "Ownership",
+        "Think Big",
+        "Earn Trust",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality"
+      ],
+      "opening": [
+        "I challenged the established construction process and invested $50K in proper vibration equipment for 20 wine pools.",
+        "We eliminated 5 months of post-repair work, achieved zero structural defects, and saved $200K in future costs—proving that upfront quality investment pays off."
+      ],
+      "situation": [
+        "2018 Civil Engineer and Project Manager leading construction of 20 wine pools with 4 million liters total capacity",
+        "$4M budget managing 15+ engineers and 25+ contractors across 6-month timeline",
+        "Traditional encofrado system inadequate for concrete quality requirements, risking structural integrity",
+        "Facing $200K+ future repair costs if vibration system not improved",
+        "Needed to challenge established process and justify $50K additional investment to stakeholders"
+      ],
+      "task": [
+        "Analyze existing vibration system performance and identify quality risks for wine pool construction",
+        "Design and implement improved vibration system with proper equipment and quality standards"
+      ],
+      "action": [
+        "Conducted comprehensive analysis of existing vibration system performance across 3 similar projects",
+        "Researched and evaluated 10+ vibration equipment options for wine pool construction requirements",
+        "Created detailed cost-benefit analysis showing $200K+ savings in future repair costs",
+        "Challenged established construction process despite resistance from experienced contractors",
+        "Implemented modular vibration system that reduced installation time by 40%"
+      ],
+      "results": [
+        "Eliminated 5 months of post-repair work through improved vibration system",
+        "Achieved 100% reduction in structural defects across all 20 wine pools",
+        "Zero client negative feedback on quality, improving satisfaction from 60% to 95%",
+        "Saved $200K+ in future repair costs, achieving 400% ROI on $50K investment",
+        "Established new quality standards for all future wine pool projects"
+      ]
+    },
+    {
+      "story_id": "construction_infrastructure",
+      "story_number": "Story 4",
+      "project": "Comprehensive Infrastructure Development Project",
+      "company": "Construction",
+      "category": "Waterfall Projects",
+      "leadership_principles": [
+        "Think Big",
+        "Deliver Results",
+        "Dive Deep",
+        "Customer Obsession",
+        "Frugality"
+      ],
+      "opening": [
+        "I led a $2M infrastructure project covering 200+ kilometers of pavement and 15,000+ streetlights.",
+        "We improved safety by 60%, increased property values by 25%, and benefited 200,000+ residents—proving that large-scale infrastructure can transform entire territories."
+      ],
+      "situation": [
+        "Led $2M infrastructure development project covering extensive territory with comprehensive pavement and lighting",
+        "Managed large-scale operations across multiple zones impacting approximately 200,000 residents",
+        "Required strategic planning for optimal resource allocation, timeline management, and quality control",
+        "Project covered vast geographic areas with complex coordination needs",
+        "Needed to deliver maximum impact across entire territory while maintaining quality standards"
+      ],
+      "task": [
+        "Manage large-scale infrastructure operations across multiple zones and vast geographic areas",
+        "Deliver comprehensive pavement and lighting systems benefiting 200,000+ residents"
+      ],
+      "action": [
+        "Implemented strategic planning for optimal resource allocation across vast territory",
+        "Coordinated teams, materials, and logistics for territory-wide infrastructure development",
+        "Established systematic quality control processes across multiple construction zones",
+        "Managed timeline and budget while ensuring comprehensive coverage of target areas",
+        "Coordinated with multiple stakeholders across different geographic zones"
+      ],
+      "results": [
+        "200+ kilometers of new pavement installed, 15,000+ streetlights across territory",
+        "60% reduction in nighttime accidents, 40% increase in pedestrian safety",
+        "25% increase in property values, 30% reduction in vehicle maintenance costs",
+        "35% improvement in road condition ratings, 45% increase in pedestrian mobility",
+        "100% coverage of target areas within timeline, 95% stakeholder satisfaction"
+      ]
+    },
+    {
+      "story_id": "construction_mall_patio_maristas",
+      "story_number": "Story 5",
+      "project": "Mall Patio Maristas Basement Construction",
+      "company": "Construction",
+      "category": "Waterfall Projects",
+      "leadership_principles": [
+        "Deliver Results",
+        "Customer Obsession",
+        "Dive Deep",
+        "Have Backbone; Disagree and Commit",
+        "Insist on the Highest Standards"
+      ],
+      "opening": [
+        "I delivered a $10M mall basement foundation with complex submersion requirements in 12 months.",
+        "We achieved 100% client satisfaction, zero technical issues, and exceeded all engineering standards—setting the foundation for an entire commercial complex."
+      ],
+      "situation": [
+        "Led first stage construction of Mall Patio Maristas basement, $10M project spanning 12 months",
+        "Complex technical submersion requirements for commercial foundation supporting entire mall structure",
+        "Managed multidisciplinary team of engineers, contractors, and specialists",
+        "Required meticulous coordination of technical specifications and timeline management",
+        "Needed to ensure client satisfaction while meeting complex engineering requirements"
+      ],
+      "task": [
+        "Deliver high-quality commercial foundation that would support entire mall structure",
+        "Manage complex technical submersion requirements within 12-month timeline"
+      ],
+      "action": [
+        "Managed multidisciplinary team of engineers, contractors, and specialists",
+        "Coordinated technical specifications, timeline management, and stakeholder communication",
+        "Implemented systematic quality control processes for complex submersion requirements",
+        "Established clear communication channels with client and all stakeholders",
+        "Maintained focus on technical excellence while ensuring client satisfaction"
+      ],
+      "results": [
+        "Completed $10M project within 12-month timeline, 100% on-time delivery",
+        "100% client satisfaction rating, exceeded client expectations on quality standards",
+        "Zero major technical issues during construction, all engineering specifications exceeded",
+        "Zero safety incidents during 12-month project, managed 50+ person team",
+        "Delivered within budget, reduced material waste by 25%, established new quality standards"
+      ]
+    },
+    {
+      "story_id": "ratherlabs_soul_journey",
+      "story_number": "Story 6",
+      "project": "Soul Protocol Development Journey",
+      "company": "Rather Labs",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Customer Obsession",
+        "Deliver Results",
+        "Dive Deep",
+        "Think Big",
+        "Have Backbone; Disagree and Commit",
+        "Bias for Action",
+        "Are Right a Lot",
+        "Earn Trust",
+        "Ownership",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality"
+      ],
+      "opening": [
+        "I led Soul's 12‑month build; when priorities shifted weekly, I reorganized 20+ engineers into focused squads to keep delivery on track.",
+        "We delivered a flawless month‑6 investor demo and launched a secure fundraising module—raising $6.2M and onboarding 400K users."
+      ],
+      "situation": [
+        "2023 Program Manager at Rather Labs leading 12-month development of Soul Protocol with $6.2M fundraising target",
+        "Managing 20+ engineers across time zones with critical milestones including investor demo at month 6",
+        "Team delivering modules effectively after reorganization but facing constant shifting client priorities",
+        "Client frequently introducing new modules out of scope requiring constant adaptation and replanning",
+        "Needed to maintain delivery velocity while handling scope changes and stakeholder expectations"
+      ],
+      "task": [
+        "Lead 12-month development of blockchain financial protocol with $6.2M fundraising target",
+        "Manage 20+ engineers across time zones while maintaining delivery velocity"
+      ],
+      "action": [
+        "Established weekly stakeholder meetings with client to understand shifting priorities and manage expectations",
+        "Implemented daily progress tracking and bi-weekly sprint reviews to maintain transparency",
+        "Created detailed investor demo preparation timeline starting 3 months before month 6 milestone",
+        "Quickly pivoted development resources when client introduced new modules mid-sprint",
+        "Personally worked 70+ hour weeks during month 6 investor demo preparation"
+      ],
+      "results": [
+        "Successfully raised $6.2M in fundraising, exceeding target by 15%",
+        "Achieved 400K users with strong engagement metrics within 6 months of launch",
+        "Completed investor demo at month 6 with 100% positive feedback from all investors",
+        "Reduced feature delivery costs by 25% through squad optimization",
+        "Maintained 95% project timeline adherence despite constant scope changes"
+      ]
+    },
+    {
+      "story_id": "ratherlabs_dei",
+      "story_number": "Story 7",
+      "project": "Rather Labs DEI Implementation",
+      "company": "Rather Labs",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Hire and Develop the Best",
+        "Strive to be Earth's Best Employer",
+        "Think Big",
+        "Are Right, A Lot",
+        "Insist on the Highest Standards"
+      ],
+      "opening": [
+        "I led a DEI transformation at Rather Labs, rebuilding the team across five countries and removing structural barriers to contribution. We promoted underrepresented talent, institutionalized inclusive hiring and mentorship, and shipped protocols that passed top security audits.",
+        "I led a DEI transformation at Rather Labs—redesigning hiring, mentorship, and team structure across five countries—to unlock underrepresented talent and ship protocols that cleared top security audits."
+      ],
+      "situation": [
+        "Joined Rather Labs as Program Manager inheriting rapidly growing engineering team expanded from 4 to 20+ developers",
+        "Team across 5 different countries and multiple time zones with talented individuals but composition challenges",
+        "Traditional hierarchical structures creating barriers for junior team members and underrepresented talent",
+        "Lacked systematic approaches to inclusive hiring and development",
+        "Managing two critical blockchain protocols requiring diverse perspectives to serve global user base"
+      ],
+      "task": [
+        "Transform team composition to reflect diverse user base we were building for globally",
+        "Create systematic approaches to inclusive hiring and development while maintaining productivity"
+      ],
+      "action": [
+        "Redesigned hiring process to actively seek diverse candidates across 5 countries",
+        "Established regular 'perspective sessions' for diverse team insights and inclusive communication practices",
+        "Created mentorship programs pairing senior with junior colleagues from underrepresented backgrounds",
+        "Promoted team members from underrepresented backgrounds to leadership roles",
+        "Implemented inclusive communication practices for remote, multicultural team"
+      ],
+      "results": [
+        "Built highly diverse, high-performing team across 5 countries delivering exceptional business results",
+        "Soul Protocol achieved 500K+ users and 3M+ transactions in first month",
+        "Successfully raised $6.2M in funding with investors noting team's diverse expertise",
+        "Achieved three promotions of team members from underrepresented backgrounds to leadership roles",
+        "Team retention improved significantly with inclusive culture cited as key factor"
+      ]
+    },
+    {
+      "story_id": "ratherlabs_soul_public_module",
+      "story_number": "Story 8",
+      "project": "Soul Protocol Public Fundraising Module",
+      "company": "Rather Labs",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Bias for Action",
+        "Deliver Results",
+        "Customer Obsession",
+        "Think Big",
+        "Have Backbone; Disagree and Commit",
+        "Dive Deep",
+        "Ownership",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality",
+        "Earn Trust",
+        "Are Right a Lot"
+      ],
+      "opening": [
+        "When the client shifted midstream, I built a three-person squad and shipped a secure fundraising module in 90 days—raising $6.2M and onboarding 300K+ users."
+      ],
+      "situation": [
+        "2023 critical product refinement session for Soul Protocol when client unexpectedly shifted priorities",
+        "Client decided to create own public fundraising module instead of using existing launchpad",
+        "Client completely underestimated scope requiring integration of app flow, FYC provider, and two payment gateways",
+        "Separate module from main Soul Protocol development requiring dedicated resources and rapid decision-making",
+        "Critical for company's $6.2M fundraising target with delivery before public sale launch"
+      ],
+      "task": [
+        "Design and implement custom public fundraising module as alternative to third-party launchpad",
+        "Integrate complex payment systems within 3-month timeline while maintaining main protocol development"
+      ],
+      "action": [
+        "Immediately analyzed scope gap between client expectations and technical requirements",
+        "Created detailed user flow for MVP fundraising process with 15+ user journey touchpoints",
+        "Assembled dedicated 3-person squad with specialized skills in payment integration",
+        "Personally worked 80+ hour weeks during critical integration phases to ensure 3-month deadline",
+        "Took full responsibility for KYC compliance implementation when original compliance officer unavailable"
+      ],
+      "results": [
+        "Successfully raised $6.2M through public sale, achieving 100% of fundraising target",
+        "Handled $300K returns due to KYC non-compliance with zero platform security issues",
+        "Launched with 300K+ users within first week of public sale",
+        "Completed complex integration in exactly 3-month timeline despite scope underestimation",
+        "Maintained 99.9% platform uptime during high-traffic fundraising period"
+      ]
+    },
+    {
+      "story_id": "golball_logistics",
+      "story_number": "Story 9",
+      "project": "Golball Logistics Optimization",
+      "company": "Golball",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Frugality",
+        "Insist on the Highest Standards",
+        "Deliver Results",
+        "Dive Deep",
+        "Customer Obsession",
+        "Bias for Action",
+        "Have Backbone; Disagree and Commit",
+        "Ownership",
+        "Think Big",
+        "Earn Trust",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Are Right a Lot"
+      ],
+      "opening": [
+        "Golball - Authenticated football memorabilia platform delivering real La Liga balls to fans' homes through digital commerce.",
+        "I optimized a failing logistics operation, cutting costs by 45% while improving delivery success from 87% to 98%.",
+        "We cut monthly total losses from $434K by 50% to -$200K and achieved zero lost balls in 6 months—turning physical product delivery into a competitive advantage."
+      ],
+      "situation": [
+        "2022 Product Manager at Golball responsible for optimizing complex logistics operation serving 1,000+ users",
+        "Company operating at significant losses ($434,654 monthly deficit) with logistics costs of $30,321/month",
+        "Process involved collecting real football balls from La Liga courts, shipping to warehouse for NFC installation",
+        "Initial process expensive and error-prone with 13% of balls getting lost in transit and high shipping costs",
+        "Needed to optimize logistics to reduce costs by 45% while maintaining quality for 15,000 users target"
+      ],
+      "task": [
+        "Optimize logistics operations to reduce costs by 45% from $35,321/month while maintaining quality standards",
+        "Improve delivery success rate from 87% to 98% to support growth from 1,000 to 15,000 users"
+      ],
+      "action": [
+        "Conducted comprehensive analysis of 10+ failed deliveries to identify root causes and cost drivers",
+        "Mapped end-to-end logistics process from La Liga courts to customer doorstep across 15 countries",
+        "Implemented real-time tracking system using QR codes and NFC devices for 100% visibility",
+        "Negotiated bulk shipping rates with 3 major carriers, reducing costs by 35%",
+        "Streamlined warehouse workflow from 8 steps to 4 steps, reducing processing time by 50%"
+      ],
+      "results": [
+        "Reduced logistics costs by 45% from $30,321/month to $16,227/month, saving $15,094/month",
+        "Improved delivery success rate from 87% to 98%, reducing lost balls from 13% to 2%",
+        "Zero balls lost in final 6 months of operation, establishing 100% reliability",
+        "Customer satisfaction scores for delivery experience increased from 3.2/5 to 4.7/5 (47% improvement)",
+        "Reduced delivery time by 40% through optimized routes and batch processing"
+      ]
+    },
+    {
+      "story_id": "ripio_failed_planning",
+      "story_number": "Story 10",
+      "project": "Ripio Tag Internal Transfer Feature",
+      "company": "Ripio",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Learn and Be Curious",
+        "Dive Deep",
+        "Have Backbone; Disagree and Commit",
+        "Deliver Results",
+        "Are Right a Lot",
+        "Bias for Action",
+        "Customer Obsession",
+        "Ownership",
+        "Think Big",
+        "Earn Trust",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Frugality"
+      ],
+      "opening": [
+        "I led a 3-week sprint that failed due to missing the Technical Lead in planning and underestimating third-party integration risks.",
+        "We delivered 12 of 15 stories despite 40% timeline extension, and I created a planning checklist that prevented similar failures in 5 subsequent sprints."
+      ],
+      "situation": [
+        "2020 Product Owner at Ripio leading critical 3-week sprint for Ripio Tag internal transfer system",
+        "Part of larger EPIC to improve user engagement and reduce external transfer fees",
+        "Sprint involved 8 developers, 2 designers, and 3 QA engineers",
+        "Conducted thorough refinement with 5 stakeholders and built comprehensive backlog with 15 user stories",
+        "Made critical mistake by not involving Technical Lead in planning and underestimating third-party integration risks"
+      ],
+      "task": [
+        "Plan and coordinate 3-week sprint activities with 8 developers, 2 designers, and 3 QA engineers",
+        "Design technical architecture and integration requirements for instant transfer functionality"
+      ],
+      "action": [
+        "Conducted 3 refinement sessions with 5 stakeholders to gather requirements and build comprehensive backlog",
+        "Created detailed sprint planning with 15 user stories, feature scope, modules, and integrations",
+        "Immediately implemented recovery plan when delays became apparent, reallocating 3 developers to alternative tasks",
+        "Had difficult conversation with stakeholders about timeline extension, taking full responsibility for planning oversight",
+        "Personally worked 60+ hour weeks during recovery phase to ensure feature delivery"
+      ],
+      "results": [
+        "Sprint timeline extended by 40% (3 weeks to 4.2 weeks) due to integration delays",
+        "Successfully delivered 12 out of 15 user stories for internal transfer feature despite delays",
+        "Reduced planning time by 30% in subsequent sprints through improved process",
+        "Established mandatory TL participation in all planning sessions going forward",
+        "Created risk assessment checklist that prevented similar failures in 5 subsequent sprints"
+      ]
+    },
+    {
+      "story_id": "ratherlabs_team_reorg",
+      "story_number": "Story 11",
+      "project": "Rather Labs Team Reorganization",
+      "company": "Rather Labs",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Hire and Develop the Best",
+        "Deliver Results",
+        "Have Backbone; Disagree and Commit",
+        "Think Big",
+        "Insist on the Highest Standards"
+      ],
+      "opening": [
+        "I reorganized a 16-person engineering team from skill-based silos into cross-functional squads.",
+        "We improved velocity by 20%, shipped 25% more features, and reduced workforce costs by 25%—turning a traditional structure into an ownership-driven model."
+      ],
+      "situation": [
+        "Led comprehensive team reorganization at Rather Labs transforming 16-person engineering team",
+        "Traditional skill-based structure (frontend, backend, infrastructure) creating bottlenecks and inefficiencies",
+        "Challenge to improve delivery velocity, increase feature output, and optimize workforce efficiency",
+        "Needed to maintain quality standards while transforming organizational structure",
+        "Required hiring and developing best talent, reallocating existing team members, and implementing new squad system"
+      ],
+      "task": [
+        "Transform from skill-based separation to cross-functional squads with ownership over features and modules",
+        "Improve delivery velocity and increase feature output while optimizing workforce efficiency"
+      ],
+      "action": [
+        "Transformed from skill-based separation to cross-functional squads with mixed experience levels",
+        "Implemented ownership model for features and modules giving teams full responsibility",
+        "Created diverse squads and established clear career development paths",
+        "Promoted team members to squad lead positions and developed internal leadership pipeline",
+        "Eliminated bottlenecks between frontend/backend/infrastructure through cross-functional collaboration"
+      ],
+      "results": [
+        "20% improvement in team velocity, 25% increase in features shipped",
+        "25% reduction in workforce costs (16 developers to 12) while increasing output",
+        "Improved code quality and reduced feature rejection rate through better ownership",
+        "Promoted team members to squad lead positions and developed internal leadership pipeline",
+        "Streamlined decision-making processes and improved cross-team communication"
+      ]
+    },
+    {
+      "story_id": "ripio_customer_obsession",
+      "story_number": "Story 12",
+      "project": "Ripio Customer Experience Improvement",
+      "company": "Ripio",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Customer Obsession",
+        "Bias for Action",
+        "Have Backbone; Disagree and Commit",
+        "Hire and Develop the Best",
+        "Learn and Be Curious",
+        "Deliver Results",
+        "Ownership",
+        "Think Big",
+        "Earn Trust",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Frugality",
+        "Are Right a Lot"
+      ],
+      "opening": [
+        "I led a customer experience overhaul that reduced deposit processing from 30 minutes to 1 minute.",
+        "Support tickets dropped 60% and user retention increased 8%—proving that fighting for user experience beats building shiny features."
+      ],
+      "situation": [
+        "2020 Product Owner at Ripio leading product initiatives for Wallet and Payments teams serving 500K+ users",
+        "Critical 40% drop-off in user engagement and 300% spike in support tickets related to deposit delays",
+        "Deposit processing time increased to 30 minutes causing significant user frustration",
+        "Confusing user flows especially for new users in Argentina, Brazil, and Mexico",
+        "Working with lean team of 6 developers and tight 6-week deadline"
+      ],
+      "task": [
+        "Improve user experience for deposits and transfers, reduce support tickets by 50%",
+        "Increase active user retention by 10% while working with lean team and tight deadline"
+      ],
+      "action": [
+        "Conducted 50+ user interviews across Argentina, Brazil, and Mexico to understand pain points",
+        "Analyzed 1,000+ support tickets to identify root causes of deposit delays and user confusion",
+        "Personally tested deposit flow 20+ times to experience user pain points firsthand",
+        "Immediately implemented hotfix for critical deposit delays while planning long-term solution",
+        "Streamlined deposit flow from 5 steps to 3 steps, reducing complexity by 60%"
+      ],
+      "results": [
+        "Reduced deposit processing time from 30 minutes to 1 minute (97% improvement)",
+        "Support tickets related to deposits dropped by 60% (from 500 to 200 monthly)",
+        "Active user retention increased by 8% in following quarter (exceeded 10% target)",
+        "User satisfaction scores improved from 2.8/5 to 4.2/5 (50% improvement)",
+        "Reduced user onboarding time from 15 minutes to 5 minutes (67% improvement)"
+      ]
+    },
+    {
+      "story_id": "ratherlabs_hatom_maintaining",
+      "story_number": "Story 13",
+      "project": "Hatom Protocol Maintenance and Updates",
+      "company": "Rather Labs",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Deliver Results",
+        "Customer Obsession",
+        "Dive Deep",
+        "Have Backbone; Disagree and Commit",
+        "Insist on the Highest Standards"
+      ],
+      "opening": [
+        "I maintained a productive blockchain protocol with an 8-person team while running parallel to Soul development.",
+        "We delivered consistent updates, maintained 100% uptime, and optimized shared resources—proving that smaller teams can effectively maintain complex systems."
+      ],
+      "situation": [
+        "Managed maintenance and development of Hatom Protocol, productive blockchain protocol requiring ongoing updates",
+        "Running in parallel with Soul Protocol development requiring careful resource allocation",
+        "Led smaller team of 8 people organized in 2 squads with shared teammates between projects",
+        "Challenge to maintain protocol stability and performance while delivering new features and updates",
+        "Ensuring both protocols received adequate attention and resources without conflicts"
+      ],
+      "task": [
+        "Maintain protocol stability and performance while delivering new features and updates",
+        "Optimize resource allocation across parallel projects ensuring both protocols thrive"
+      ],
+      "action": [
+        "Led 8-person team organized in 2 squads with shared teammates between projects",
+        "Successfully managed shared teammates between Hatom and Soul Protocol development",
+        "Optimized resource allocation across parallel projects without conflicts",
+        "Maintained team productivity despite smaller size through efficient coordination",
+        "Balanced resources between two active projects while maintaining focus on both protocols"
+      ],
+      "results": [
+        "Maintained Hatom Protocol stability and performance with zero critical protocol failures",
+        "Successfully deployed regular updates and patches while maintaining protocol security",
+        "Delivered new modules and features consistently with smaller team",
+        "Successfully managed Hatom alongside Soul Protocol without conflicts",
+        "Optimized shared team member utilization achieving cost efficiency through resource sharing"
+      ]
+    },
+    {
+      "story_id": "golball_scaling",
+      "story_number": "Story 14",
+      "project": "Golball Business Scaling",
+      "company": "Golball",
+      "category": "IT Agile Projects",
+      "leadership_principles": [
+        "Think Big",
+        "Are Right a Lot",
+        "Deliver Results",
+        "Dive Deep",
+        "Customer Obsession",
+        "Bias for Action",
+        "Have Backbone; Disagree and Commit",
+        "Ownership",
+        "Earn Trust",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality"
+      ],
+      "opening": [
+        "Golball - Authenticated football memorabilia platform delivering real La Liga balls to fans' homes through digital commerce.",
+        "I developed a vision to scale from football collectibles to a multi-sport platform capturing 1% of the $26B global market.",
+        "We secured $5M funding, launched 3 new leagues, and built technology supporting 15+ sports—turning a single-sport success into a global expansion strategy."
+      ],
+      "situation": [
+        "2022 Product Manager at Golball identified critical opportunity to expand beyond initial La Liga success",
+        "Proven model with 1,000+ users and $20 average tickets but only capturing 0.01% of $26B global market",
+        "Challenge convincing skeptical stakeholders (investors, team, existing partners) to think bigger",
+        "Needed to develop vision for scaling from football collectibles to multi-sport, multi-league marketplace",
+        "Required comprehensive expansion strategy while maintaining current operations and proving scalability"
+      ],
+      "task": [
+        "Conduct comprehensive market research and competitive analysis for global sports memorabilia expansion",
+        "Design scalable technology platform architecture for multi-sport and multi-league operations"
+      ],
+      "action": [
+        "Conducted extensive market research analyzing 50+ sports leagues and 20+ memorabilia companies globally",
+        "Created detailed technology architecture for multi-sport platform with modular authentication systems",
+        "Established partnership framework and initiated negotiations with 3 European football leagues",
+        "Immediately began technology platform redesign when market research showed 15% annual growth potential",
+        "Challenged investor skepticism about expansion complexity with data-driven growth projections"
+      ],
+      "results": [
+        "Secured buy-in from leadership and investors for expansion strategy with $5M additional funding",
+        "Launched partnerships with 3 additional European football leagues within 6 months (exceeded target by 50%)",
+        "Developed technology platform capable of handling 15+ sports and 5+ authentication methods",
+        "Created scalable business model supporting growth from 1K to 100K+ users",
+        "Presented vision demonstrating 10x business growth potential within 2 years"
+      ]
+    },
+    {
+      "story_id": "construction_estacion_espejo",
+      "story_number": "Story 15",
+      "project": "Estación Espejo Urban Recovery Project",
+      "company": "Construction",
+      "category": "Waterfall Projects",
+      "leadership_principles": [
+        "Customer Obsession",
+        "Deliver Results",
+        "Dive Deep",
+        "Think Big",
+        "Have Backbone; Disagree and Commit",
+        "Bias for Action",
+        "Ownership",
+        "Earn Trust",
+        "Insist on Highest Standards",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Frugality",
+        "Are Right a Lot"
+      ],
+      "opening": [
+        "I led a $180M urban recovery project that faced a critical 2-month delay when heavy rains flooded 3 zones.",
+        "We refused to compromise quality standards despite pressure to accelerate, maintained zero accidents, and personally negotiated with finance to secure advance payments—delivering 98% timeline adherence while proving that safety and quality beat speed."
+      ],
+      "situation": [
+        "2018 Civil Engineer and Project Manager leading comprehensive urban recovery project for Estación Espejo serving 5,000+ families",
+        "$180M budget managing 15+ engineers, 20+ contractors, and 100+ community stakeholders across 12-month timeline",
+        "Area suffered from severe infrastructure deficiencies (90% of homes lacked proper sanitation) and high crime rates (60% above city average)",
+        "Critical 2-month delay occurred when heavy rains flooded 3 zones, threatening project timeline and stakeholder relationships",
+        "Needed to transform area through infrastructure development while maintaining quality standards and managing financial flow"
+      ],
+      "task": [
+        "Conduct comprehensive community needs assessment and stakeholder mapping for 5,000+ families",
+        "Design and implement project management structure for 30+ engineers and 20+ contractors"
+      ],
+      "action": [
+        "Conducted comprehensive community needs assessment with 200+ family interviews and 50+ stakeholder meetings",
+        "Created detailed project timeline with 8 construction phases and established weekly progress tracking",
+        "Implemented GIS mapping system to identify 800+ critical infrastructure points requiring intervention",
+        "Immediately implemented emergency response system when heavy rains caused flooding in 3 zones",
+        "Personally negotiated with finance department to secure advance payments and maintain cash flow during delays"
+      ],
+      "results": [
+        "Successfully served 5,000+ families directly, exceeding target by 10%",
+        "20-30% reduction in sanitation-related illnesses, 35% decrease in respiratory illnesses",
+        "40% increase in residents' perception of safety, 10-20% reduction in minor crimes",
+        "600+ new streetlights installed, 100-150 new local businesses created, 15% employment increase",
+        "Completed project within 12-month timeline with 98% adherence despite 2-month weather delay"
+      ]
+    }
+  ]
+}
